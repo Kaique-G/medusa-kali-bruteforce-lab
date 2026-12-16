@@ -70,7 +70,7 @@ Estudo de enumeração e visibilidade de compartilhamentos de rede.
 
 O relatório técnico completo, com explicações, procedimentos, anotações e capturas de tela, está disponível na pasta:
 
-📂 [Acessar documentação e relatório](docs/)
+📄 [Abrir relatório técnico completo em PDF](docs/Relat%C3%B3rio%20do%20projeto%20com%20medusa.pdf)
 
 ## 📚 Aprendizados
 
